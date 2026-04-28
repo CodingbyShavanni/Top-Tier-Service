@@ -1,0 +1,89 @@
+<section>
+  <h2>Book Your Pickup</h2>
+  <p>Fill this out and we’ll confirm your laundry pickup by text.</p>
+
+  <form action="https://formspree.io/f/yourcode" method="POST" class="highlight" style="text-align:left;">
+    
+    <label>Your Name</label><br>
+    <input type="text" name="name" required style="width:100%; padding:12px; margin:8px 0 18px;"><br>
+
+    <label>Phone Number</label><br>
+    <input type="tel" name="phone" required style="width:100%; padding:12px; margin:8px 0 18px;"><br>
+
+    <label>Pickup Address</label><br>
+    <textarea name="address" required placeholder="Street address, apartment number, gate code if needed" style="width:100%; padding:12px; margin:8px 0 18px;"></textarea><br>
+
+    <label>City / Area</label><br>
+    <input type="text" name="city" required placeholder="Prosper, Arlington, Little Elm, etc." style="width:100%; padding:12px; margin:8px 0 18px;"><br>
+
+    <label>Load Size</label><br>
+    <select name="load_size" required style="width:100%; padding:12px; margin:8px 0 18px;">
+      <option value="">Select one</option>
+      <option>Small Load — $30</option>
+      <option>Medium Load — $45</option>
+      <option>Large Load — $60</option>
+      <option>Extra Large Load — $75</option>
+    </select><br>
+
+    <label>How Many Loads?</label><br>
+    <input type="number" name="num_loads" required min="1" style="width:100%; padding:12px; margin:8px 0 18px;"><br>
+
+    <h3>Laundry Preferences</h3>
+
+    <label>Detergent (Included)</label><br>
+    <select name="detergent" required style="width:100%; padding:12px; margin:8px 0 18px;">
+      <option value="">Select one</option>
+      <option>Tide (included)</option>
+      <option>Gain (included)</option>
+      <option>Arm & Hammer (included)</option>
+      <option>Purex (included)</option>
+      <option>No preference</option>
+    </select><br>
+
+    <label>Preferred Detergent Upgrades</label><br>
+    <input type="checkbox" name="upgrade" value="Mrs Meyers +$5/load"> Mrs. Meyer’s Clean Day (+$5/load)<br>
+    <input type="checkbox" name="upgrade" value="Persil +$8/load"> Persil Premium Care (+$8/load)<br><br>
+
+    <label>Enhancements</label><br>
+    <input type="checkbox" name="addons" value="Scent Booster +$5/load"> Scent Booster (Long-lasting freshness) (+$5/load)<br>
+    <input type="checkbox" name="addons" value="Fabric Softener +$3/load"> Fabric Softener (+$3/load)<br><br>
+
+    <p class="small-text">Dryer sheets are included with every service.</p>
+    <p class="small-text">Add-ons and upgrades are applied per load.</p>
+
+    <h3>Bedding & Linen Service (Optional)</h3>
+
+    <label>Do you have bedding items for service?</label><br>
+    <select name="bedding" style="width:100%; padding:12px; margin:8px 0 18px;">
+      <option value="None">None</option>
+      <option>Queen Bedding — $50</option>
+      <option>King / Oversized Bedding — $60</option>
+    </select><br>
+
+    <label>How many bedding items?</label><br>
+    <input type="number" name="bedding_qty" min="1" style="width:100%; padding:12px; margin:8px 0 18px;"><br>
+
+    <p class="small-text">
+      Includes comforters, sheets, and duvet covers. All bedding is washed and handled separately.
+    </p>
+
+    <p class="small-text">
+      Heavily soiled or oversized items may require additional drying time and may incur an additional charge.
+    </p>
+
+    <label>Preferred Pickup Date</label><br>
+    <input type="date" name="pickup_date" required style="width:100%; padding:12px; margin:8px 0 18px;"><br>
+
+    <label>Special Instructions</label><br>
+    <textarea name="notes" rows="4" placeholder="Gate code, detergent preference, special items, etc." style="width:100%; padding:12px; margin:8px 0 18px;"></textarea><br>
+
+    <button type="submit" class="button" style="border:none; cursor:pointer; width:100%;">
+      Request Pickup
+    </button>
+
+  </form>
+
+  <p class="small-text">
+    Prefer texting? Text “LAUNDRY” to 469-443-6877.
+  </p>
+</section>
